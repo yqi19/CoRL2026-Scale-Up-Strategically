@@ -196,7 +196,6 @@ Each run writes one log per seed and a `SUMMARY.txt` with the mean success rate 
 |---|---|---|
 | Episodes per seed | ~200, spread evenly over all grid cells | 200 sampled cells, 1 episode each |
 | Seeds | 42, 40, 41 | 40, 41, 42 |
-| Distractors | same-color objects that differ only in the probed factor | none in 70% of episodes |
 | Metric | simulator success rate, mean over seeds | simulator success rate, mean over seeds |
 
 Full protocol (max steps, replanning, task difficulty): [`evaluation`](evaluation).
